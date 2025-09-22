@@ -2,3 +2,6 @@ MANZANA
 BANANA
 Fresa
 Naranja
+Piña
+Mango
+Durazno

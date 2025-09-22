@@ -2,3 +2,6 @@ NUEVA YORK
 TOKIO
 París
 Londres
+Madrid
+Roma
+Berlín
