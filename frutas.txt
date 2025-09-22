@@ -1,6 +1,6 @@
 BANANA
+Durazno
 Fresa
+Mango
 Naranja
 Piña
-Mango
-Durazno

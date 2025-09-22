@@ -1,6 +1,6 @@
-TOKIO
-París
+Berlín
 Londres
 Madrid
+París
 Roma
-Berlín
+TOKIO
