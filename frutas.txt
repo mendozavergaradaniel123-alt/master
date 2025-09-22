@@ -1,2 +1,4 @@
 MANZANA
 BANANA
+Fresa
+Naranja
